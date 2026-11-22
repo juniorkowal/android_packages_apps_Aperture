@@ -187,4 +187,7 @@
         <item>on</item>
         <item>on_ffc_only</item>
     </string-array>
+    <string-array name="camerax_force_disabled_quirks" translatable="false">
+        <item>androidx.camera.camera2.internal.compat.quirk.PreviewDelayWhenVideoCaptureIsBoundQuirk</item>
+    </string-array>
 </resources>
