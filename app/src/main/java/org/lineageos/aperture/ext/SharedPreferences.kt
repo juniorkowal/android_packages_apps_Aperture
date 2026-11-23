@@ -331,9 +331,8 @@ internal var SharedPreferences.leveler: Boolean
 
 // Video stabilization
 private const val VIDEO_STABILIZATION_KEY = "video_stabilization"
-private const val VIDEO_STABILIZATION_DEFAULT = true
-internal val SharedPreferences.videoStabilization: Boolean
-    get() = getBoolean(VIDEO_STABILIZATION_KEY, VIDEO_STABILIZATION_DEFAULT)
+internal fun SharedPreferences.videoStabilization(default: Boolean) =
+    getBoolean(VIDEO_STABILIZATION_KEY, default)
 
 // Edge mode
 private const val EDGE_MODE_KEY = "edge_mode"

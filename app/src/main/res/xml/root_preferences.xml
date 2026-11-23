@@ -78,7 +78,7 @@
         app:title="@string/video_header">
 
         <SwitchPreference
-            app:defaultValue="true"
+            app:defaultValue="@bool/config_defaultVideoStabilization"
             app:iconSpaceReserved="false"
             app:key="video_stabilization"
             app:summary="@string/video_stabilization_summary"

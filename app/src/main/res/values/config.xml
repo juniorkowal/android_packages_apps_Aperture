@@ -84,4 +84,8 @@
     <!-- Whether we should use high resolution output size or not.
          See: StreamConfigurationMap.getHighResolutionOutputSizes() for more info. -->
     <bool name="config_enableHighResolution">true</bool>
+
+    <!-- Whether video stabilization is on until the user changes it.
+         Turn it off on devices that stabilize on the CPU and can't keep up. -->
+    <bool name="config_defaultVideoStabilization">true</bool>
 </resources>

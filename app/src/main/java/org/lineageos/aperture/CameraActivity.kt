@@ -1608,7 +1608,9 @@ open class CameraActivity : AppCompatActivity(R.layout.activity_camera) {
                         )
                         setVideoStabilizationMode(
                             if (cameraMode == CameraMode.VIDEO &&
-                                sharedPreferences.videoStabilization
+                                sharedPreferences.videoStabilization(
+                                    resources.getBoolean(R.bool.config_defaultVideoStabilization)
+                                )
                             ) {
                                 VideoStabilizationMode.getMode(camera)
                             } else {
